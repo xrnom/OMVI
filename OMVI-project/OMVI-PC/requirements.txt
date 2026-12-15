@@ -1,0 +1,9 @@
+numpy
+psutil
+opencv-python
+mediapipe
+sounddevice
+faster-whisper
+edge-tts
+cryptography
+Pillow
